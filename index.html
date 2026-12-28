@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Password Strength Checker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- The card that holds everything -->
+    <main class="container">
+
+        <h1>Password Checker</h1>
+        <p>Check how strong a password is.</p>
+
+        <!-- Password box -->
+        <label for="password">Sample password</label>
+        <input type="password" id="password" placeholder="Type a made-up password" autocomplete="off">
+
+        <!-- Show/hide button (works in Phase 4) -->
+        <button type="button" id="toggle">Show Password</button>
+
+        <!-- Strength bar and result (work in Phase 5) -->
+        <div class="strength-bar">
+            <div id="strength"></div>
+        </div>
+        <h2 id="result">Enter a password</h2>
+
+        <!-- Tips (update live in Phase 6) -->
+        <ul id="suggestions">
+            <li>Use at least 12 characters</li>
+            <li>Include uppercase and lowercase letters</li>
+            <li>Include numbers and symbols</li>
+        </ul>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
