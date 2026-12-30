@@ -1,0 +1,230 @@
+/* =================================
+   PASSWORD STRENGTH CHECKER
+   Craftwork Design System
+================================= */
+
+/* 1. GLOBAL SETTINGS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #FFFFFF;
+    color: #000000;
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    line-height: 1.5;
+}
+
+
+/* 2. MAIN CONTAINER */
+
+.container {
+    width: 100%;
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 60px 20px;
+}
+
+
+/* 3. HEADER */
+
+.header {
+    max-width: 650px;
+    margin: 0 auto 45px;
+    text-align: center;
+}
+
+.tag {
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    color: #606060;
+    margin-bottom: 20px;
+}
+
+.header h1 {
+    font-size: 42px;
+    font-weight: 600;
+    letter-spacing: -2px;
+    line-height: 1.14;
+    margin-bottom: 15px;
+}
+
+.description {
+    font-size: 16px;
+    color: #606060;
+    line-height: 1.6;
+}
+
+
+/* 4. PASSWORD CARD */
+
+.password-card {
+    background: #F4F4F4;
+    max-width: 520px;
+    margin: 0 auto;
+    padding: 30px;
+    border: 1px solid #0000001A;
+    border-radius: 12px;
+
+    box-shadow:
+        0 1px 3px rgba(47, 43, 67, 0.1);
+}
+
+.password-card label {
+    display: block;
+    font-size: 14px;
+    font-weight: 500;
+    margin-bottom: 12px;
+}
+
+
+/* 5. PASSWORD INPUT */
+
+.input-box {
+    display: flex;
+    align-items: center;
+    background: #FFFFFF;
+    border: 1px solid #00000029;
+    border-radius: 10px;
+    padding: 5px 10px;
+    transition: border 0.2s ease;
+}
+
+.input-box:focus-within {
+    border-color: #1ABCFE;
+}
+
+.input-box input {
+    flex: 1;
+    width: 100%;
+    padding: 12px 5px;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: #000000;
+    font-size: 16px;
+}
+
+.input-box input::placeholder {
+    color: #999999;
+}
+
+.input-box button {
+    border: none;
+    background: #1E1E1E;
+    color: #FFFFFF;
+    padding: 9px 16px;
+    border-radius: 9999px;
+    cursor: pointer;
+    font-size: 13px;
+    transition: background 0.2s ease;
+}
+
+.input-box button:hover {
+    background: #383838;
+}
+
+
+/* 6. STRENGTH SECTION */
+
+.strength-section {
+    margin-top: 30px;
+}
+
+.strength-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+#strengthText {
+    font-weight: 600;
+}
+
+
+/* 7. STRENGTH PROGRESS BAR */
+
+.strength-bar {
+    height: 7px;
+    width: 100%;
+    background: #E5E5E5;
+    border-radius: 9999px;
+    overflow: hidden;
+}
+
+#strengthFill {
+    height: 100%;
+    width: 0%;
+    background: #1ABCFE;
+    border-radius: 9999px;
+    transition: width 0.3s ease;
+}
+
+
+/* 8. PASSWORD REQUIREMENTS */
+
+.requirements {
+    margin-top: 30px;
+}
+
+.requirements h3 {
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.requirements ul {
+    list-style: none;
+}
+
+.requirements li {
+    font-size: 14px;
+    color: #606060;
+    padding: 9px 0;
+    border-bottom: 1px solid #0000001A;
+}
+
+
+/* 9. FOOTER */
+
+footer {
+    text-align: center;
+    margin-top: 40px;
+    color: #999999;
+    font-size: 12px;
+}
+
+
+/* 10. RESPONSIVE DESIGN */
+
+@media (max-width: 600px) {
+
+    .container {
+        padding: 45px 15px;
+    }
+
+    .header h1 {
+        font-size: 30px;
+    }
+
+    .description {
+        font-size: 14px;
+    }
+
+    .password-card {
+        padding: 22px 18px;
+    }
+
+    .strength-info {
+        font-size: 13px;
+    }
+
+}
